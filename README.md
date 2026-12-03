@@ -18,7 +18,7 @@
 
 ## 🧠 About Me
 
-I'm a **Business Support Engineer** passionate about **Python programming, software development, and data analysis**. I enjoy building real-world projects and learning new technologies, and I'm working towards a career as a Python / Django developer and data analyst.
+I'm a ** Technical Engineer** passionate about **Python programming, software development, and data analysis**. I enjoy building real-world projects and learning new technologies, and I'm working towards a career as a Python / Django developer and data analyst.
 
 <!-- Add more about yourself here (fun fact, location, etc.) -->
 
